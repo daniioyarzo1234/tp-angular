@@ -1,0 +1,11 @@
+<h1>{{declaramos}}</h1>
+<p [style.color]="activo ? 'green' : 'red'"> {{nombre}} </p>
+<p>{{edad}}</p>
+<p>{{ciudad}}</p>
+<p>{{activo}}</p>
+
+<button (click)="toggle()">cambiar estado</button>
+
+<div [class.destacado]="estaDestacado"(click)="toggleDestacado()">
+    click para destacar
+</div>
